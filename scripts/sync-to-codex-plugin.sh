@@ -61,6 +61,8 @@ EXCLUDES=(
   "/.pre-commit-config.yaml"
   "/.version-bump.json"
   "/.worktrees/"
+  "/dev.kiro/"
+  "/plugin.json"
   ".DS_Store"
 
   # Root ceremony files

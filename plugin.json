@@ -1,0 +1,31 @@
+{
+  "name": "superpowers",
+  "version": "7.1.0",
+  "description": "Core skills library: TDD, debugging, collaboration patterns, and proven techniques",
+  "author": {
+    "name": "Jesse Vincent",
+    "email": "jesse@fsck.com"
+  },
+  "homepage": "https://github.com/obra/superpowers",
+  "repository": "https://github.com/obra/superpowers",
+  "license": "MIT",
+  "keywords": [
+    "superpowers",
+    "skills",
+    "brainstorming",
+    "build",
+    "make",
+    "create",
+    "implement",
+    "feature",
+    "plan",
+    "design",
+    "debug",
+    "bug",
+    "fix",
+    "tdd",
+    "test",
+    "refactor",
+    "review"
+  ]
+}

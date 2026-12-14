@@ -18,6 +18,7 @@ Superpowers is a complete software development methodology for your coding agent
   - [GitHub Copilot CLI](#github-copilot-cli)
   - [Grok Build CLI](#grok-build-cli)
   - [Kimi Code](#kimi-code)
+  - [Kiro](#kiro)
   - [OpenCode](#opencode)
   - [Pi](#pi)
   - [Qwen Code](#qwen-code)
@@ -220,6 +221,15 @@ Superpowers is available in Kimi Code's plugin marketplace.
   ```
 
 - Detailed docs: [docs/README.kimi.md](docs/README.kimi.md)
+
+### Kiro
+
+Kiro installs Superpowers as a power (it reads the Agent Plugins layout):
+
+- Open the Powers panel and choose Add Custom Power.
+- Choose Import power from GitHub and enter `https://github.com/obra/superpowers`, or Import power from a folder for a local checkout.
+
+Kiro activates a power from its `plugin.json` keywords and surfaces `dev.kiro/INSTRUCTIONS.md`, which tells the model to load `using-superpowers` first. Tool names are mapped in `skills/using-superpowers/references/kiro-tools.md`.
 
 ### OpenCode
 
